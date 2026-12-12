@@ -19,13 +19,11 @@ SETUP CHECKLIST (do all of these this week):
 import sys
 from datetime import date
 
-
 def main():
     """Print your name, Python version, and today's date."""
     print("Name: Yah Andy")
     print(f"Python version: {sys.version}")
     print(f"Today's date: {date.today().isoformat()}")
-
 
 if __name__ == "__main__":
     main()
