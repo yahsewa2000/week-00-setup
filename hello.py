@@ -15,20 +15,16 @@ SETUP CHECKLIST (do all of these this week):
      and step through it with the VS Code debugger until you find the bug.
 """
 
+
 import sys
 from datetime import date
 
 
 def main():
-    """Print your name, the Python version, and today's date.
-
-    Example output:
-        Name: Alex Martin
-        Python version: 3.12.4 (main, ...)
-        Today's date: 2026-12-09
-    """
-    # TODO: print your name, sys.version, and today's date (date.today()).
-    raise NotImplementedError
+    """Print your name, Python version, and today's date."""
+    print("Name: Yah Andy")
+    print(f"Python version: {sys.version}")
+    print(f"Today's date: {date.today().isoformat()}")
 
 
 if __name__ == "__main__":
